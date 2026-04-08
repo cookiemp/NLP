@@ -1,56 +1,25 @@
-# NLP Project: Open Exploration with N-Gram Language Models
+# NLP N-Gram Project
 
-This folder now contains a self-contained N-gram language modeling project that satisfies the assignment requirements without external dependencies like `nltk`.
+This project contains a simple N-gram language model implemented in Python.
 
-## Files
+## File
 
-- `ngram_project.py`: main implementation and demo
-- `data/campus_announcements.txt`: custom one-sentence-per-line corpus
-- `1.py`, `2.py`, `3.py`: earlier prototype scripts left in place
+- `1.py`: main script for training, evaluating, and demoing the model
 
-## Project idea
+## Dataset
 
-The final application is a **campus announcement language model**. It learns common academic announcement patterns and uses a trigram model to:
+The script uses the Brown Corpus from NLTK, specifically the `news` and `reviews` categories.
 
-- predict likely next words for campus-style messages
-- score the plausibility of new announcements
-- compare raw MLE baselines against smoothed models using perplexity
+## Features
 
-## Assignment requirements covered
+- Unigram, bigram, and trigram models
+- OOV handling with `<UNK>`
+- Laplace smoothing and trigram interpolation
+- Perplexity evaluation
+- Simple autocomplete demo
 
-1. **N-gram modeling**  
-   The script computes unigram, bigram, and trigram counts and MLE probabilities in log-space.
-
-2. **Handling unknown words**  
-   The model builds a fixed vocabulary from the training set and maps rare or unseen words to `<UNK>`.
-
-3. **Smoothing / discounting**  
-   The implementation includes:
-   - Add-k smoothing for bigrams and trigrams
-   - Linear interpolation for trigrams
-
-4. **Intrinsic evaluation**  
-   The script performs a deterministic train/dev/test split and reports held-out test perplexity.
-
-## How to run
+## Run
 
 ```bash
-python ngram_project.py
+python 1.py
 ```
-
-## What the script prints
-
-- corpus statistics
-- best smoothing settings selected on the dev set
-- test-set perplexity for:
-  - unigram MLE
-  - bigram MLE
-  - trigram MLE
-  - smoothed bigram/trigram models
-- a short autocomplete and sentence-plausibility demo
-
-## Suggested report summary
-
-You can describe the project like this:
-
-> I built a self-contained N-gram language model for campus announcements using a custom corpus. The system implements unigram, bigram, and trigram MLE models in log-space, handles OOV words using a fixed vocabulary and `<UNK>`, and applies Add-k smoothing plus linear interpolation to avoid zero probabilities. I used a train/dev/test split, tuned smoothing on the dev set, and evaluated final performance with perplexity on the held-out test set. The smoothed models achieved lower and finite perplexity compared with raw MLE baselines, showing that smoothing improves generalization on unseen text.
