@@ -1,0 +1,175 @@
+the library opens early during exam week
+the library extends evening hours during exam week
+the writing center offers free tutoring every monday
+the writing center offers free tutoring every tuesday
+the writing center offers free tutoring every wednesday
+the math lab offers peer support in the afternoon
+the math lab offers peer support after class
+the computer lab stays open until nine on weekdays
+the computer lab stays open until ten during finals
+students can borrow laptops from the media desk
+students can borrow chargers from the media desk
+students can reserve study rooms online
+students can reserve lab equipment online
+students should bring their id cards to the exam hall
+students should submit project reports before friday
+students should check the portal for schedule updates
+students should check email for scholarship updates
+the registrar released the final exam timetable
+the registrar released the updated graduation list
+the registrar posted the add drop deadline on monday
+the registrar posted the fee payment deadline on monday
+the science club will host a robotics workshop
+the science club will host a coding workshop
+the debate club will host a public speaking workshop
+the music club will host auditions next week
+the film club will host a screening on friday
+the entrepreneurship club will host a startup pitch night
+the department will host a research seminar tomorrow
+the department will host a guest lecture tomorrow
+the department will host a curriculum review meeting
+the department announced a new data science course
+the department announced a new machine learning course
+the department announced a new research grant
+the dean congratulated the scholarship recipients today
+the dean congratulated the debate team today
+the dean encouraged students to apply for internships
+the dean encouraged students to visit the career fair
+the career office shared interview tips with seniors
+the career office shared resume tips with first years
+the career office scheduled mock interviews for friday
+the career office scheduled employer sessions for friday
+the campus clinic provides free flu shots in april
+the campus clinic provides free counseling on weekdays
+the campus clinic reminds students to carry insurance cards
+the security office reminds students to lock residence doors
+the security office reminds students to report suspicious activity
+the hostel office assigned rooms to first year students
+the hostel office assigned rooms to transfer students
+the cafeteria serves vegetarian lunch on wednesday
+the cafeteria serves fresh fruit every morning
+the cafeteria serves hot tea during cold weather
+the bookstore stocks new notebooks every semester
+the bookstore stocks engineering manuals every semester
+the bookstore offers discounts on lab coats this month
+the bookstore offers discounts on calculators this month
+the football team won the regional semifinal yesterday
+the football team begins training at six tomorrow
+the basketball team begins training at seven tomorrow
+the volleyball team begins training after classes
+the athletics office announced trials for the relay team
+the athletics office announced trials for the swim team
+the research office invited proposals from graduate students
+the research office invited proposals from faculty mentors
+the research office approved travel funding for presenters
+the innovation hub supports student startup teams
+the innovation hub supports student prototype teams
+the innovation hub opened applications for incubator space
+the language center offers evening french classes
+the language center offers evening german classes
+the language center offers beginner swahili classes
+the engineering lab requires safety goggles at all times
+the chemistry lab requires closed shoes at all times
+the biology lab requires gloves during sample collection
+the physics lab will close for maintenance on thursday
+the chemistry lab will close for maintenance on friday
+the network team will upgrade campus wifi tonight
+the network team will upgrade server storage tonight
+the network team restored internet access before noon
+the student portal shows continuous assessment marks
+the student portal shows hostel allocation results
+the student portal shows semester registration status
+the finance office opened an appeal window for penalties
+the finance office opened a payment desk near the library
+the finance office confirmed bursary disbursement today
+the alumni office launched a mentoring program this semester
+the alumni office launched a speaker series this semester
+the admissions office welcomed new applicants this morning
+the admissions office welcomed exchange students this morning
+the admissions office published entry requirements online
+the examinations office sealed answer booklets at noon
+the examinations office printed seat numbers at noon
+the examinations office reminded invigilators about reporting time
+the environmental club organized a campus clean up
+the environmental club organized a tree planting exercise
+the red cross chapter organized a blood donation drive
+the student council discussed transport concerns yesterday
+the student council discussed cafeteria prices yesterday
+the student council requested more lighting near the library
+the student council requested more printers in the lab
+the honors program selected twenty students for mentorship
+the honors program selected ten students for research training
+the peer mentors welcomed first year students at orientation
+the peer mentors guided visitors across the main campus
+the orientation team prepared welcome packs for freshmen
+the orientation team prepared name tags for volunteers
+the communications office posted event photos online
+the communications office posted internship notices online
+the communications office shared the weekly bulletin online
+the library staff arranged new journals on the top shelf
+the library staff arranged donated books in the archive room
+the library staff scheduled information literacy sessions
+many students revised in the silent reading area
+many students revised in the group discussion room
+many students attended the morning seminar
+many students attended the coding bootcamp
+many students visited the career fair
+many students visited the health desk
+our project team presented the final prototype yesterday
+our project team presented the progress report yesterday
+our project team submitted the design document on time
+our project team submitted the testing report on time
+the machine learning class meets in room twelve
+the operating systems class meets in room fourteen
+the database systems class meets in room sixteen
+the software engineering class meets after lunch
+the statistics class meets before lunch
+the ethics class meets every thursday afternoon
+the lecturer uploaded slides before the lesson
+the lecturer uploaded grades after moderation
+the lecturer uploaded assignment feedback last night
+the lecturer discussed exam strategies with the class
+the lecturer discussed project milestones with the class
+the lecturer reminded everyone about academic honesty
+the supervisor reviewed our proposal this morning
+the supervisor reviewed our methodology this morning
+the supervisor approved the final questionnaire
+the supervisor approved the revised budget
+the capstone showcase starts at two in the auditorium
+the innovation showcase starts at three in the auditorium
+the awards ceremony starts at four in the auditorium
+the volunteer desk opens at eight near the gate
+the help desk opens at eight near the gate
+the registration desk opens at seven near the hall
+the shuttle bus leaves the main gate every hour
+the shuttle bus leaves the hostel gate every hour
+the morning briefing starts exactly at eight
+the evening briefing starts exactly at six
+please submit the internship form by monday
+please submit the clearance form by friday
+please submit the abstract before noon
+please collect certificates from the front office
+please collect lab coats from the supply room
+please collect meal cards from the finance office
+do not leave bags unattended in classrooms
+do not leave laptops unattended in the library
+do not share portal passwords with friends
+do not enter the lab without permission
+remember to charge your laptop before the workshop
+remember to sign the attendance sheet before leaving
+remember to wear your name badge during the conference
+remember to join the online session before nine
+the final year class will defend projects next week
+the final year class will defend proposals next week
+the postgraduate office will verify thesis formatting tomorrow
+the postgraduate office will verify fee clearance tomorrow
+the seminar room will be available after lunch
+the conference room will be available after lunch
+the media team recorded the keynote session yesterday
+the media team recorded the award ceremony yesterday
+the support team solved the printer problem quickly
+the support team solved the login problem quickly
+the teaching assistant answered questions after class
+the teaching assistant answered emails after class
+the lab instructor demonstrated the circuit design carefully
+the lab instructor demonstrated the safety procedure carefully
